@@ -1,0 +1,34 @@
+VOCABULARY MEMORIZER - DEVELOPMENT PROGRESS TRACKING LOG
+=========================================================
+Project Name: Vocabulary Memorizer
+Current Date: May 23, 2026
+
+1. ARCHITECTURAL OVERVIEW
+-------------------------
+We are building a highly clean, intuitive, and interactive vocabulary memorization app for students. To guarantee data precision (with correct synonyms, daily expressions, and usage details) we integrate state-of-the-art server-side Gemini AI generation using the official @google/genai SDK on Node.js.
+
+Key Architectural Specs:
+- Backend: Express (server.ts) with custom routing API `/api/explain-word` leveraging the `gemini-3.5-flash` model. Uses strict structural JSON response schema typing to prevent parsing failures.
+- Frontend: Single-page layout with high-contrast slate aesthetics, fluid typography configurations, robust local state, and browser-native Text-to-Speech (speechSynthesis) to offer pronunciations.
+- Storage: Browser local storage is implemented for instant local persistence of the student's personal word list, review history, and daily streaks. This avoids requiring heavy, unrequested DB servers while maintaining offline-capable progress trackers.
+
+2. LOGGED FEATURES IMPLEMENTED
+------------------------------
+- [✓] Project Scaffolding: Migrated package.json to a hybrid full-stack (Vite + Express) build framework.
+- [✓] Metadata Sync: Updated metadata.json indicating support for server-side Gemini capabilities.
+- [✓] Backend Services: Enabled Express proxy routing with strict JSON response schemes using Gemini to secure student searches.
+- [✓] Frontend Core: Completed beautiful card-flipping flashcards, robust deck filters, and local state integrations.
+- [✓] TTS Pronunciation: Configured rate-adjustable Web Speech interfaces on words, synonyms, and conversational expressions.
+- [✓] Progress Trackers & Quizzes: Integrated offline persistence, daily revision trackers, and multiple-choice cloze drills.
+- [✓] Accessible Theme Toggle: Responsive support for active theme settings (light/dark slate variations) across the complete user interface.
+- [✓] Recharts line chart: Dynamic visualization tracking 7-day vocab mastery counts with smooth Cartesian layout layers.
+- [✓] Multi-Deck System: Multi-deck folder directory permitting students to create, select, rename, and delete named decks.
+- [✓] Word Relocation Engine: Granular controls to copy/move individual words, and bulk operate checkbox lists via a high-contrast action portal.
+- [✓] Interactive Document Reader Sandbox: Enabled PDF parsing (using CDN-loaded PDF.js) and plain text uploaded/pasted files. Interactively tokenized lines into individually hoverable and clickable word elements.
+- [✓] Word Isolation Hover Inspector: Prominent hover telemetry showing the active hovered word by itself, complete with immediate Speech Synthesis spoken feedback.
+- [✓] Click-to-Save Gemini Lookup: Empowered students to click any word in the book, consult the live Gemini proxy dictionary, and save it directly with its AI-powered definitions/examples to an exciting or new study deck.
+- [✓] Multimodal Audio Sync Transcriber: Implemented raw audio file upload formats mapped against high-precision word-by-word chronological timestamp lists.
+- [✓] Word-by-Word Live Audio Highlights: Engineered continuous runtime alignment tracking HTML5 player positions to highlight spoken words in real-time.
+- [✓] Subsecond Playback Seeking & Speech Fallbacks: Programmed interactive caption jumping where clicking any word relocates the audio timeline, coupled with a browser SpeechSynthesis word-boundary sync tracker.
+
+All code updates are recorded inside this tracking log automatically to comply with student preferences.

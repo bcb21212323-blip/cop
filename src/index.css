@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@variant dark (&:where(.dark, .dark *));
+
+/* Smooth, premium scrollbars and smooth document layouts */
+html, body {
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+}
+
+/* Subtle elegant keyframe animations */
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.15; transform: scale(1); }
+  50% { opacity: 0.3; transform: scale(1.05); }
+}
+
+@keyframes colorMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-pulseGlow {
+  animation: pulseGlow 8s ease-in-out infinite;
+}
+
+.animate-colorMove {
+  background-size: 200% 200%;
+  animation: colorMove 6s ease infinite;
+}
+
+.shadow-glow-purple {
+  box-shadow: 0 10px 30px -5px rgba(168, 85, 247, 0.4), 0 0 20px 2px rgba(236, 72, 153, 0.2);
+}
+
+.shadow-glow-purple:focus-within, .shadow-glow-purple:focus {
+  box-shadow: 0 12px 35px -3px rgba(168, 85, 247, 0.55), 0 0 25px 5px rgba(236, 72, 153, 0.35);
+}
+
+

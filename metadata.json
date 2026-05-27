@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Vocabulary Memorizer",
+  "description": "An interactive full-stack learning tool powered by Gemini to help students master new words, study daily life examples, find synonyms, listen to pronunciations, play quizzes, and practice flashcards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
