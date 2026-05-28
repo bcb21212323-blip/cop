@@ -27,6 +27,13 @@ const PORT = 3000;
 // Central OpenRouter Fetch Helper
 async function callOpenRouter(payload: any): Promise<any> {
   const apiKey = (process.env.OPENROUTER_API_KEY || "").replace(/^["']|["']$/g, "").trim();
+  // Debugging aid (do not log the key itself)
+  console.log(
+    "[OpenRouter] OPENROUTER_API_KEY present:",
+    Boolean(process.env.OPENROUTER_API_KEY),
+    "len:",
+    (process.env.OPENROUTER_API_KEY || "").length
+  );
   if (!apiKey) {
     throw new Error("OpenRouter API key is not configured inside your environment secrets. Please configure OPENROUTER_API_KEY in the Settings > Secrets panel.");
   }
